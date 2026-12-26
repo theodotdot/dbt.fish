@@ -9,7 +9,7 @@ TAB to trigger fish native completion, CTRL+D to trigger fzf.
 Install with [Fisher](https://github.com/jorgebucaran/fisher):
 
 ```fish
-fisher install theodotdot/dbt-completion
+fisher install theodotdot/dbt.fish
 ```
 
 # Features
